@@ -1,4 +1,4 @@
-# Quellenverzeichnis – „Linux statt Windows"
+# Quellenverzeichnis – „Linux statt Windows"   
 
 > Ubuntu-Referenzversion: 26.04 LTS „Resolute Raccoon"
 
